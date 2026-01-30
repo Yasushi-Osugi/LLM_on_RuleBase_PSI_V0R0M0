@@ -1,0 +1,34 @@
+{
+  "plugin": "one_node.before_load.apply_operator_spec",
+  "meta_path": "runs\\one_node\\20260112_001343\\meta\\run_meta.json",
+  "operator_specs_count": 1,
+  "result": {
+    "applied": 1,
+    "skipped": 0,
+    "errors": 0
+  },
+  "details": [
+    {
+      "spec": {
+        "operator": "demand_adjust_csv",
+        "params": {
+          "months": [
+            "2026-05",
+            "2026-06"
+          ],
+          "rate": -0.1
+        },
+        "reason": {
+          "picked_from_issue": "SHORTAGE",
+          "severity": "HIGH",
+          "summary_status": "WARN"
+        }
+      },
+      "ok": true,
+      "message": "expanded to meta.config.demand_adjust"
+    }
+  ],
+  "source": {
+    "current_operator_spec": null
+  }
+}

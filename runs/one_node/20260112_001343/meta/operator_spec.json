@@ -1,0 +1,16 @@
+{
+  "operator": "production_adjust_csv",
+  "params": {
+    "months": [
+      "2025-03",
+      "2025-04",
+      "2025-05"
+    ],
+    "rate": 0.1
+  },
+  "reason": {
+    "picked_from_issue": "SEASONAL_PREBUILD",
+    "severity": "MED",
+    "summary_status": "WARN"
+  }
+}

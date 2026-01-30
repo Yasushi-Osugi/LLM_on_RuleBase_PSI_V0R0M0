@@ -1,0 +1,28 @@
+{
+  "data_dir": "data/rice_v0_on_CAP",
+  "args": {
+    "data_dir": "data/rice_v0_on_CAP",
+    "cap_mode": "soft",
+    "timeseries_name": null,
+    "shelf_life": null,
+    "runs_dir": "runs/one_node",
+    "run_meta": "configs/rice_demand_adjust_demo.json"
+  },
+  "run_dir": "runs\\one_node\\20260130_102116",
+  "plugin": {
+    "name": "export_bundle",
+    "version": "0.2.1",
+    "category": "one_node.after_run",
+    "inputs": [
+      "model",
+      "run_dir"
+    ],
+    "outputs": [
+      "one_node_result_timeseries.csv",
+      "kpi_summary.json",
+      "psi_overview.png",
+      "run_meta.json"
+    ],
+    "description": "Export one_node run bundle (csv/json/png/meta). Save png without blocking GUI (no plt.show())."
+  }
+}

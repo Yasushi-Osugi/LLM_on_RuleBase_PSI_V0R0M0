@@ -1,0 +1,35 @@
+{
+  "plugin": "one_node.before_load.apply_operator_spec",
+  "meta_path": "runs\\one_node\\20260112_011835\\meta\\run_meta.json",
+  "operator_specs_count": 1,
+  "result": {
+    "applied": 1,
+    "skipped": 0,
+    "errors": 0
+  },
+  "details": [
+    {
+      "spec": {
+        "operator": "production_adjust_csv",
+        "params": {
+          "months": [
+            "2025-03",
+            "2025-04",
+            "2025-05"
+          ],
+          "rate": 0.1
+        },
+        "reason": {
+          "picked_from_issue": "SEASONAL_PREBUILD",
+          "severity": "MED",
+          "summary_status": "WARN"
+        }
+      },
+      "ok": true,
+      "message": "production_adjust set: months=['2025-03', '2025-04', '2025-05'], rate=0.1"
+    }
+  ],
+  "source": {
+    "current_operator_spec": null
+  }
+}

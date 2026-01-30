@@ -1,0 +1,90 @@
+{
+  "summary": {
+    "status": "WARN",
+    "top_issues": [
+      "SHORTAGE",
+      "SEASONAL_PREBUILD"
+    ]
+  },
+  "kpi": {
+    "service_level_avg": 1.0004122861265718,
+    "ship_util_avg": 0.29629629629629634,
+    "prod_util_avg": 0.07936507936507936,
+    "demand_cv": 0.014803853056144251,
+    "backlog_end": 0.0,
+    "inventory_end": 220.0,
+    "waste_sum": 0.0,
+    "over_i_sum": 0.0
+  },
+  "issues": [
+    {
+      "code": "SHORTAGE",
+      "severity": "HIGH",
+      "evidence": {
+        "backlog_streak": 4,
+        "months": [
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08"
+        ],
+        "service_level_avg": 1.0004122861265718,
+        "service_level_target": 0.95
+      },
+      "recommend": [
+        {
+          "operator": "demand_adjust_csv",
+          "hint": {
+            "months": [
+              "2026-05",
+              "2026-06"
+            ],
+            "rate": -0.1
+          }
+        },
+        {
+          "operator": "allocation_csv",
+          "hint": {
+            "cap_S_months": [
+              "2026-05",
+              "2026-06"
+            ],
+            "delta": 10
+          }
+        }
+      ]
+    },
+    {
+      "code": "SEASONAL_PREBUILD",
+      "severity": "MED",
+      "evidence": {
+        "stress_months": [
+          "2025-06",
+          "2025-07",
+          "2025-08"
+        ],
+        "inv_lean_threshold": 24.375,
+        "mean_demand": 97.5,
+        "lookback_months": 6,
+        "prebuild_candidate_months": [
+          "2025-03",
+          "2025-04",
+          "2025-05"
+        ]
+      },
+      "recommend": [
+        {
+          "operator": "production_adjust_csv",
+          "hint": {
+            "months": [
+              "2025-03",
+              "2025-04",
+              "2025-05"
+            ],
+            "rate": 0.1
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "operator": "demand_adjust_csv",
+  "params": {
+    "months": [
+      "2026-05",
+      "2026-06"
+    ],
+    "rate": -0.1
+  },
+  "reason": {
+    "picked_from_issue": "SHORTAGE",
+    "severity": "HIGH",
+    "summary_status": "WARN"
+  }
+}

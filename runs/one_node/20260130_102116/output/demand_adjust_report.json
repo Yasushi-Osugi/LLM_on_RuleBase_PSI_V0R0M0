@@ -1,0 +1,24 @@
+{
+  "plugin": "one_node.before_load.demand_adjust_csv",
+  "format": "long",
+  "timeseries_name": "virtual_node_timeseries.csv",
+  "months": [
+    "2027-05",
+    "2027-06"
+  ],
+  "rate": -0.1,
+  "factor": 0.9,
+  "matched_items": [
+    "demand",
+    "demand_lots",
+    "demand_qty"
+  ],
+  "columns": {
+    "month_col": "month",
+    "node_col": "node_name",
+    "item_col": "item",
+    "value_col": "value"
+  },
+  "rows_touched": 0,
+  "changes": []
+}

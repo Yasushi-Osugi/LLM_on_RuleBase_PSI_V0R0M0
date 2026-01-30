@@ -1,0 +1,25 @@
+{
+  "plugin": "one_node.after_run.diagnose_one_node",
+  "inputs": {
+    "timeseries": "runs\\one_node\\20260130_102124\\output\\one_node_result_timeseries.csv"
+  },
+  "thresholds": {
+    "backlog_streak_n": 2,
+    "service_level_target": 0.95,
+    "cap_bind_ratio": 0.95,
+    "cap_bind_streak_n": 2,
+    "demand_cv_threshold": 0.3,
+    "inv_over_cap_streak_n": 2,
+    "seasonal_prebuild_lookback_months": 12,
+    "seasonal_prebuild_inv_months": 2.0,
+    "seasonal_prebuild_reco_rate": 1.5,
+    "seasonal_prebuild_backlog_threshold": 0.0
+  },
+  "outputs": {
+    "diagnosis": "runs\\one_node\\20260130_102124\\output\\diagnosis.json"
+  },
+  "result": {
+    "status": "WARN",
+    "issue_count": 1
+  }
+}

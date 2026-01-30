@@ -1,0 +1,41 @@
+{
+  "plugin": "one_node.before_load.apply_operator_spec",
+  "meta_path": "runs\\one_node\\20260130_102124\\meta\\run_meta.json",
+  "operator_specs_count": 1,
+  "result": {
+    "applied": 1,
+    "skipped": 0,
+    "errors": 0
+  },
+  "details": [
+    {
+      "spec": {
+        "operator": "production_adjust_timeseries_csv",
+        "params": {
+          "months": [
+            "2026-09",
+            "2026-10"
+          ],
+          "delta": 116.0,
+          "enabled": true
+        },
+        "reason": {
+          "picked_from_issue": null,
+          "severity": null,
+          "summary_status": "OK",
+          "strategy": "rice_gap_smoothing_equal",
+          "gap_total": 232.0,
+          "prod_window": [
+            "2026-09",
+            "2026-10"
+          ]
+        }
+      },
+      "ok": true,
+      "message": "expanded to meta.config.production_adjust_timeseries"
+    }
+  ],
+  "source": {
+    "current_operator_spec": null
+  }
+}

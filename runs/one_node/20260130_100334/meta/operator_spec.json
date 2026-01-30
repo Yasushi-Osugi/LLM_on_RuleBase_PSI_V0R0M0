@@ -1,0 +1,15 @@
+{
+  "operator": "demand_adjust_csv",
+  "params": {
+    "months": [
+      "2027-05",
+      "2027-06"
+    ],
+    "rate": -0.1
+  },
+  "reason": {
+    "picked_from_issue": null,
+    "severity": null,
+    "summary_status": "OK"
+  }
+}

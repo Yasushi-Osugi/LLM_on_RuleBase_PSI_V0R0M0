@@ -1,0 +1,57 @@
+{
+  "summary": {
+    "status": "WARN",
+    "top_issues": [
+      "SHORTAGE"
+    ]
+  },
+  "kpi": {
+    "service_level_avg": 1.0004122861265718,
+    "ship_util_avg": 0.29629629629629634,
+    "prod_util_avg": 0.7142857142857142,
+    "demand_cv": 0.014803853056144251,
+    "backlog_end": 0.0,
+    "inventory_end": 220.0,
+    "waste_sum": 0.0,
+    "over_i_sum": 0.0
+  },
+  "issues": [
+    {
+      "code": "SHORTAGE",
+      "severity": "HIGH",
+      "evidence": {
+        "backlog_streak": 4,
+        "months": [
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08"
+        ],
+        "service_level_avg": 1.0004122861265718,
+        "service_level_target": 0.95
+      },
+      "recommend": [
+        {
+          "operator": "demand_adjust_csv",
+          "hint": {
+            "months": [
+              "2026-05",
+              "2026-06"
+            ],
+            "rate": -0.1
+          }
+        },
+        {
+          "operator": "allocation_csv",
+          "hint": {
+            "cap_S_months": [
+              "2026-05",
+              "2026-06"
+            ],
+            "delta": 10
+          }
+        }
+      ]
+    }
+  ]
+}

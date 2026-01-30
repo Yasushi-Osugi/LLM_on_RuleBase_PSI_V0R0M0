@@ -1,0 +1,75 @@
+{
+  "summary": {
+    "status": "WARN",
+    "top_issues": [
+      "SHORTAGE"
+    ]
+  },
+  "kpi": {
+    "service_level_avg": 1.0002748574177145,
+    "ship_util_avg": 0.3233333333333334,
+    "prod_util_avg": NaN,
+    "demand_cv": 0.014168747854356222,
+    "backlog_end": 0.0,
+    "inventory_end": 368.0,
+    "waste_sum": 0.0,
+    "over_i_sum": 0.0
+  },
+  "issues": [
+    {
+      "code": "SHORTAGE",
+      "severity": "HIGH",
+      "evidence": {
+        "backlog_streak": 5,
+        "months": [
+          "2027-05",
+          "2027-06",
+          "2027-07",
+          "2027-08",
+          "2027-09"
+        ],
+        "service_level_avg": 1.0002748574177145,
+        "service_level_target": 0.95
+      },
+      "recommend": [
+        {
+          "operator": "demand_adjust_csv",
+          "hint": {
+            "months": [
+              "2027-05",
+              "2027-06"
+            ],
+            "rate": -0.1
+          }
+        },
+        {
+          "operator": "production_adjust_timeseries_csv",
+          "hint": {
+            "months": [
+              "2026-09",
+              "2026-10"
+            ],
+            "delta": 81.0,
+            "rate": 0.0,
+            "enabled": true,
+            "reason": {
+              "method": "crop_year_balance",
+              "crop_year": "2026",
+              "crop_year_months": [
+                "2026-09",
+                "2027-08"
+              ],
+              "demand_total": 1162.0,
+              "production_total": 1000.0,
+              "begin_inventory": 0.0,
+              "supply_total": 1000.0,
+              "gap": 162.0,
+              "safety_factor": 1.0,
+              "delta_total": 162.0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

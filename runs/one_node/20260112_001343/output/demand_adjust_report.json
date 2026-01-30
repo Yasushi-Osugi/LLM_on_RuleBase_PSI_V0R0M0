@@ -1,0 +1,39 @@
+{
+  "plugin": "one_node.before_load.demand_adjust_csv",
+  "format": "long",
+  "timeseries_name": "virtual_node_timeseries.csv",
+  "months": [
+    "2026-05",
+    "2026-06"
+  ],
+  "rate": -0.1,
+  "factor": 0.9,
+  "matched_items": [
+    "demand",
+    "demand_lots",
+    "demand_qty"
+  ],
+  "columns": {
+    "month_col": "month",
+    "node_col": "node_name",
+    "item_col": "item",
+    "value_col": "value"
+  },
+  "rows_touched": 2,
+  "changes": [
+    {
+      "month": "2026-05",
+      "item": "demand",
+      "before": 96.0,
+      "after": 86.4,
+      "node_name": "VIRTUAL_NODE"
+    },
+    {
+      "month": "2026-06",
+      "item": "demand",
+      "before": 96.0,
+      "after": 86.4,
+      "node_name": "VIRTUAL_NODE"
+    }
+  ]
+}
